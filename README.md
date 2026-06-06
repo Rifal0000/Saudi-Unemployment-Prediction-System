@@ -1,5 +1,3 @@
-}
-
 Saudi Unemployment Prediction System
 
 Overview
@@ -90,4 +88,4 @@ Repository Structure
 
 Project Status
 
-Completed Academic Project – Artificial Intelligence Cours
+Completed Academic Project – Artificial Intelligence Course
